@@ -645,7 +645,7 @@ arrive, the report page, a licence, or anything else.
 
 - **In RadReport**: **Contact us** in the left column, or the **Contact us** button at the top of **Help**.
   **Write an email** opens a new email to the author in your own mailbox; **WhatsApp** opens a chat.
-- **Email**: **Kazim.radfar7@gmail.com**
+- **Email**: **radreport.contact@gmail.com**
 - **WhatsApp**: **@KRadfar**
 - **Download page**: https://github.com/kazimradfar/RadReport
 

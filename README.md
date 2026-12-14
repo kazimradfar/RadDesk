@@ -17,8 +17,7 @@ Everything stays on your own computer.
 **Assets**, click `RadReport_Setup_v….exe` for Windows 10 and 11 (64-bit; no administrator password needed),
 or the `…_Mac_AppleSilicon.dmg` / `…_Mac_Intel.dmg` for a Mac (macOS 13 or newer).
 
-**Free for 30 days**, with every feature. Then $5 a month, billed once a year ($60), or $100 once for a
-lifetime licence on one computer.
+**Free for 30 days**, with every feature. Licence options and prices are shown in the program (Settings → Licence).
 
 ![The worklist](docs/images/worklist.png)
 

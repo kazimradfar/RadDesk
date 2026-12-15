@@ -31,7 +31,7 @@ The original OFL 1.1 license is included alongside the font.
 ## Sample studies (added only when the doctor asks)
 
 Included in the Windows program as `samples/RadReport_samples_v1.zip` (also on the download page). Not part of
-RadReport's own code.
+RadDesk's own code.
 
 - Chest CT from The Cancer Imaging Archive (TCIA), LIDC-IDRI collection. Licence: Creative Commons Attribution
   3.0 (CC BY 3.0). Armato SG III et al. (2015), doi:10.7937/K9/TCIA.2015.LO9QL9SX; Clark K et al. (2013), The

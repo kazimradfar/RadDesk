@@ -1,31 +1,31 @@
-RADREPORT - LICENCE AGREEMENT AND MEDICAL DISCLAIMER
-Version 1 - 3 December 2026
+RADDESK - LICENCE AGREEMENT AND MEDICAL DISCLAIMER
+Version 2 - 15 December 2026 (the program RadReport is now called RadDesk)
 
 Copyright (C) 2026 Kazim Radfar. All rights reserved.
 
-Please read this agreement. By installing or using RadReport you accept it. If you do not
-accept it, do not install or use RadReport.
+Please read this agreement. By installing or using RadDesk you accept it. If you do not
+accept it, do not install or use RadDesk.
 
 
 1. WHO THIS AGREEMENT IS BETWEEN
 
-"The author" is Kazim Radfar, who makes RadReport. "You" are the person who installs or uses
-RadReport.
+"The author" is Kazim Radfar, who makes RadDesk. "You" are the person who installs or uses
+RadDesk.
 
 
-2. WHAT RADREPORT IS, AND WHAT IT IS NOT
+2. WHAT RADDESK IS, AND WHAT IT IS NOT
 
-RadReport is a tool that helps a qualified radiologist or physician receive images, write
+RadDesk is a tool that helps a qualified radiologist or physician receive images, write
 reports and send them.
 
-RadReport is not a certified medical device. It has not been certified, cleared or approved by
+RadDesk is not a certified medical device. It has not been certified, cleared or approved by
 any medical device authority (for example the FDA in the United States, or under CE marking in
 Europe).
 
-RadReport does not make diagnoses, does not interpret images and does not give medical advice.
+RadDesk does not make diagnoses, does not interpret images and does not give medical advice.
 Templates, phrases and "Normal" texts are only starting points for your own words.
 
-Images: RadReport shows images on an ordinary computer screen. The screen, image compression
+Images: RadDesk shows images on an ordinary computer screen. The screen, image compression
 (for example JPEG pictures sent by email) and missing images can hide findings. You decide
 whether the images you received are complete and good enough for a report, and you use the
 original images and a suitable display wherever your work or local rules require it.
@@ -37,7 +37,7 @@ checking.
 
 3. YOUR RESPONSIBILITY
 
-You alone are responsible for every report you write, sign and send with RadReport: its
+You alone are responsible for every report you write, sign and send with RadDesk: its
 content, the patient it belongs to, and the person it is sent to. You check each report before
 signing it and each recipient before sending. You are responsible for being qualified and
 permitted to report studies where you work.
@@ -45,22 +45,22 @@ permitted to report studies where you work.
 
 4. PATIENT DATA AND PRIVACY
 
-RadReport keeps studies, reports and settings on your own computer. It does not send them, or
-any information about how you use RadReport, to the author. Data leaves your computer only
+RadDesk keeps studies, reports and settings on your own computer. It does not send them, or
+any information about how you use RadDesk, to the author. Data leaves your computer only
 when you send or copy it yourself (for example a report sent by email).
 
 You are responsible for the patient data on your computer: following the privacy and medical
 record laws that apply to you, protecting the computer (a password, updates, disk encryption
-where needed), and making backups. RadReport does not make backups outside your computer;
-back up the RadReport data folder regularly (see the user manual).
+where needed), and making backups. RadDesk does not make backups outside your computer;
+back up the RadDesk data folder regularly (see the user manual).
 
 If you connect your email, its app password is kept in the Windows Credential Manager, never
-in RadReport's files.
+in RadDesk's files.
 
 
 5. TRIAL AND LICENCE
 
-You may use RadReport free for 30 days from its first start on a computer, with all features.
+You may use RadDesk free for 30 days from its first start on a computer, with all features.
 After that, writing new reports needs a licence key. Reports you already made can still be
 opened, viewed, exported and sent.
 
@@ -69,21 +69,21 @@ date in the key; a lifetime licence has no end date. A different computer needs 
 contact the author.
 
 You may not share, sell or publish a licence key; change or get around the trial or the
-licence check; or copy, modify, decompile or reverse-engineer RadReport, except as far as the
+licence check; or copy, modify, decompile or reverse-engineer RadDesk, except as far as the
 law or the licences of the third-party components (point 8) allow.
 
 
 6. NO WARRANTY
 
-RadReport is provided "as is". The author works carefully, but, as far as the law allows, does
-not promise that RadReport is free of errors, will always work, or is suitable for your
+RadDesk is provided "as is". The author works carefully, but, as far as the law allows, does
+not promise that RadDesk is free of errors, will always work, or is suitable for your
 particular purpose, and gives no other warranty.
 
 
 7. LIMITS OF LIABILITY
 
 As far as the law allows, the author is not liable for any loss or damage arising from using
-RadReport or from not being able to use it, including medical decisions, wrong or missed
+RadDesk or from not being able to use it, including medical decisions, wrong or missed
 findings, reports sent to the wrong person, lost data and lost income. Where liability cannot
 be excluded, it is limited to the amount you paid for your licence in the 12 months before the
 claim.
@@ -93,21 +93,21 @@ Nothing in this agreement limits any liability that cannot be limited by law.
 
 8. THIRD-PARTY COMPONENTS
 
-RadReport includes free and open-source components (for example Qt and PySide6 under the GNU
+RadDesk includes free and open-source components (for example Qt and PySide6 under the GNU
 LGPL, and open fonts under the SIL Open Font License). They stay under their own licences,
-listed in THIRD_PARTY_LICENSES.md, which is installed with RadReport. Where those licences give
+listed in THIRD_PARTY_LICENSES.md, which is installed with RadDesk. Where those licences give
 you rights (for example to replace the Qt libraries), this agreement does not limit them.
 
 
 9. NEW VERSIONS
 
-A new version of RadReport may come with a new version of this agreement. RadReport shows it
+A new version of RadDesk may come with a new version of this agreement. RadDesk shows it
 to you before you continue.
 
 
 10. ENDING
 
-This agreement ends if you break it; you then stop using RadReport. Points 2, 3, 4, 6 and 7
+This agreement ends if you break it; you then stop using RadDesk. Points 2, 3, 4, 6 and 7
 continue to apply.
 
 
@@ -116,4 +116,4 @@ continue to apply.
 Kazim Radfar
 Email: radreport.contact@gmail.com
 WhatsApp: @KRadfar
-Download page: https://github.com/kazimradfar/RadReport
+Download page: https://github.com/kazimradfar/RadDesk

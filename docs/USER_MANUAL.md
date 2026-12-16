@@ -93,7 +93,8 @@ other large programs) for the fastest work: see chapter 7.
 - **Updating:** open the newer `.dmg`, drag RadDesk onto Applications and choose **Replace**. The Mac asks
   **Open Anyway** once more for the new version. Your studies, reports, settings and licence stay.
 - **Removing:** drag RadDesk from Applications to the Bin. Your studies and reports stay on the Mac.
-- **Your data** is kept in your home folder → Library → Application Support → RadDesk.
+- **Your data** is kept in your home folder → Library → Application Support → RadReport (the folder keeps the
+  program's earlier name, so nothing is lost when you update).
 
 
 **Only download RadDesk from the official download page**, github.com/kazimradfar/RadDesk
@@ -170,7 +171,7 @@ Then the welcome window opens. It takes about two minutes.
 
 ![The worklist](images/worklist.png)
 
-- **Left column**: **Worklist** (your studies), **Clinics**, **Templates**, **Sample studies** (a CT and an MRI
+- **Left column**: **Worklist** (your studies), **Clinics**, **Statements** (what each clinic owes you), **Templates**, **Sample studies** (a CT and an MRI
   to practise on, any time), **Settings**, **Help** (this manual), **Contact us** (the author helps) and **About**. The left column hides while a study is open, so the images have more room.
 - **Top bar**: your name and the **trial / licence** button (click it to buy or enter a licence key).
 - **The window title** shows the patient of the open study, so you always see whose study you are reporting.
@@ -236,6 +237,25 @@ Hover over the clinic in the worklist to see "Recognised from the images".
   RadDesk does not guess: you choose.
 - Your own choice always comes first, then the email address. The name in the images is used only for
   studies that did not come by email: in an email it says where the images were made, not who sent them.
+
+---
+
+### Monthly statements: what each clinic owes you
+
+Clinics pay you per report. **Statements** in the left column counts, for any month, the reports you signed
+for each clinic, by study type, and works out the amount with your own prices.
+
+![Clinic statements](images/statements.png)
+
+1. Choose the **month** at the top, and type your **currency** once (for example AFN or USD).
+2. Select a clinic and press **Prices…**: your price for each study type (CT, MR, CR…), and one for
+   **Any other type**. Each clinic can have its own prices.
+3. When a clinic pays, press **Payment received…** and type the amount. The list shows what is **still to pay**.
+4. **Save statement PDF…** makes a one-page statement for that clinic: totals by study type, then every report
+   (date, report number, patient, study, price). Send it with your monthly bill.
+
+A report counts in the month you **first signed** it (an addendum is a correction, not a new report). Reports
+without a clinic are listed as **No clinic**: give them their clinic in the worklist so nothing is missed.
 
 ---
 
@@ -401,6 +421,17 @@ The report is on the right: **clinical information** (optional), **findings** an
 - The draft **saves automatically** while you type.
 - **Preview** (**Ctrl+P**) shows the PDF inside RadDesk, marked "DRAFT – NOT SIGNED".
 
+### The patient's other studies
+
+When RadDesk already has another study of the same patient, a blue line appears above the report:
+**"This patient has 2 other studies in RadDesk: show and compare…"**. Click it to see each earlier (or later)
+study with its date, type and report. **Add comparison line to my findings** writes, for example,
+*"Comparison: CT Chest of 2026-03-12."* at the top of your findings.
+
+RadDesk counts a study as the same patient only when the **patient ID** is the same, or, when an ID is missing,
+when **name and birth date** are both the same. A name alone is never enough. The window shows the name and ID
+of each study, so you can see for yourself.
+
 ### Reports in Farsi
 
 - **16 Farsi templates** ("عادی – …"), the same normal reports as the English ones, in Iranian Farsi wording:
@@ -410,8 +441,6 @@ The report is on the right: **clinical information** (optional), **findings** an
   Persian digits (2026-12-04 is printed **۱۴۰۵/۰۹/۱۳**). Patient names, IDs and the report number are printed
   exactly as received.
 - The **left/right check** reads Farsi too: **چپ** and **راست** are compared with the side in the DICOM images.
-
----
 
 ## 10. Checking and signing
 
@@ -433,6 +462,36 @@ The report is on the right: **clinical information** (optional), **findings** an
 - The report is **locked**. To correct it, use **Add addendum…**: the addendum is dated, signed and added
   below the original in a **new PDF version** (v2, v3…). Earlier versions are kept.
 - **Open PDF** opens the newest version.
+
+### Critical findings
+
+When a report contains something the clinic must hear about at once (for example a tension pneumothorax),
+tick **Critical finding** next to the Impression heading before signing. Then:
+
+- The PDF shows **CRITICAL FINDING** in red above the impression.
+- Right after signing, RadDesk asks **how and to whom you told the clinic** (phone call, WhatsApp, email, in
+  person). Tell the clinic, then press **Record now**. If you need a moment, press **Later**.
+- Until you have recorded it, the worklist shows a red **Critical: tell clinic** mark on the study; afterwards
+  **Critical: clinic told**. The button **Clinic told…** on the study adds another record at any time.
+- The records cannot be changed or deleted, and they are part of the audit log: proof that you passed the
+  finding on.
+
+### The QR code: proof that a report is genuine
+
+Every signed report (and every addendum version) carries a **QR code** next to your signature. Anyone with
+the report, the clinic, the patient or another doctor, can scan it with a phone camera. A page on the RadDesk
+website then shows whether the report is **genuine**, with the report number, patient, study, date, your
+name and your **doctor's code**:
+
+- If someone changes the patient, the date or the doctor on a copy, the page says **NOT GENUINE**.
+- If someone copies your QR code onto a different report, the page shows the *original* patient and study, so
+  the difference is visible.
+- Your **doctor's code** (for example `7F3A-91C2-0B4E-D85A`) is printed under the QR code and shown in
+  **Settings → My profile & stamp**. It belongs to your RadDesk only. Tell your clinics your code once, so
+  they know your reports.
+- The check runs in the phone's browser. Nothing about the patient is sent anywhere.
+
+You can switch the QR code off in **Settings → My profile & stamp**.
 
 ---
 
@@ -538,12 +597,16 @@ studies and view, open and send signed reports; writing and signing new reports 
 ## 14. Your data and backups
 
 Everything stays on your computer, in `%APPDATA%\RadReport` (on a Mac: your home folder → Library →
-Application Support → RadDesk):
+Application Support → RadReport; both keep the program's earlier name). RadDesk from the Microsoft Store keeps it
+in your user folder instead (`C:\Users\<your name>\RadDesk`), so it is not removed if you uninstall the app.
+The Store version and the downloaded version each keep their own data.
 
 - `radreport.db`: worklist, reports and history
 - `store\`: received images (read-only)
 - `reports\`: signed PDFs, by year and month
 - `logs\audit.jsonl`: a tamper-evident record of opening, signing and sending (no patient names)
+- `profile\report-key.pem`: your **report key**, which signs the QR code on your reports (keep it private;
+  your backup keeps it, so your doctor's code stays the same on a new computer)
 - `prepared\`: studies made ready to open quickly (at most 4 GB; the oldest go first; safe to delete,
   RadDesk prepares them again)
 

@@ -54,6 +54,7 @@ RadDesk's own code.
 | pylibjpeg-openjpeg / OpenJPEG | MIT / BSD-2-Clause |
 | keyring | MIT |
 | cryptography | Apache-2.0 or BSD-3-Clause |
+| segno (QR codes on signed reports) | BSD-3-Clause |
 
 GPL-only packages are deliberately not used (for example `pylibjpeg-libjpeg` is GPL-3.0).
 The full license texts are available from each project's website and package metadata.

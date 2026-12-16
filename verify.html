@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Check a RadDesk report</title>
+<style>
+  body { font: 16px/1.55 system-ui, "Segoe UI", Tahoma, sans-serif; color: #1e293b; background: #f1f5f9; margin: 0; }
+  main { max-width: 640px; margin: 0 auto; padding: 24px 18px 40px; }
+  h1 { font-size: 1.35em; margin: 0 0 4px; }
+  .fa { direction: rtl; text-align: right; font-family: Tahoma, "Segoe UI", sans-serif; }
+  .card { background: #fff; border-radius: 12px; padding: 18px 20px; margin-top: 16px; box-shadow: 0 1px 3px #0002; }
+  .ok { border-left: 6px solid #15803d; } .bad { border-left: 6px solid #b91c1c; }
+  .verdict { font-size: 1.2em; font-weight: 700; margin: 0 0 10px; }
+  .ok .verdict { color: #15803d; } .bad .verdict { color: #b91c1c; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 6px 0; border-bottom: 1px solid #e2e8f0; vertical-align: top; }
+  td:first-child { color: #64748b; width: 40%; padding-right: 10px; }
+  .code { font-family: ui-monospace, Consolas, monospace; font-weight: 700; letter-spacing: .5px; }
+  .muted { color: #64748b; font-size: .92em; }
+  a { color: #1d4ed8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Check a RadDesk report</h1>
+  <div class="fa">بررسی اصالت گزارش رادیولوژی</div>
+  <div id="result" class="card"><p class="verdict">Checking…</p></div>
+  <div class="card">
+    <p><b>How to use this check</b></p>
+    <p class="muted">This page proves that the details above were signed in the doctor's RadDesk and not changed.
+      Compare them with the paper or PDF in your hand: the patient, study, date and report ID must be the same.
+      The doctor's code belongs to one doctor's RadDesk; ask the doctor for his code if you have not seen it before.
+      The check runs only in your browser: nothing is sent to anyone.</p>
+    <p class="fa muted">این صفحه نشان می‌دهد که مشخصات بالا در نرم‌افزار RadDesk پزشک امضا شده و تغییر نکرده است.
+      آن‌ها را با گزارش در دست خود مقایسه کنید: نام بیمار، نوع تصویربرداری، تاریخ و شمارهٔ گزارش باید یکی باشند.</p>
+  </div>
+  <p class="muted" style="margin-top:18px">RadDesk · <a href="./">kazimradfar.github.io/RadDesk</a></p>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/tweetnacl@1.0.3/nacl-fast.min.js" defer></script>
+<script src="verify.js"></script>
+<script>
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+  function row(label, value, cls) { return "<tr><td>" + label + "</td><td" + (cls ? ' class="' + cls + '"' : "") + ">" + esc(value) + "</td></tr>"; }
+  const REASONS = {
+    missing: ["No report code in this address", "Scan the QR code printed on the report."],
+    damaged: ["The code is damaged", "Scan the QR code again, closer and in good light."],
+    invalid: ["NOT GENUINE: these details were changed or not signed by RadDesk", "Do not rely on this report; ask the doctor who signed it."],
+    unsupported: ["This browser cannot check the code", "Open this page in an up-to-date Chrome, Edge, Firefox or Safari."],
+  };
+  window.addEventListener("load", async function () {
+    const box = document.getElementById("result");
+    const result = await RadDeskVerify.checkFragment(location.hash, crypto.subtle, window.nacl);
+    if (!result.ok) {
+      const [title, help] = REASONS[result.reason] || REASONS.invalid;
+      box.className = "card bad";
+      box.innerHTML = '<p class="verdict">✗ ' + esc(title) + '</p><p class="muted">' + esc(help) + "</p>";
+      return;
+    }
+    const d = result.data;
+    const signed = (d.t || "").replace("T", " ");
+    box.className = "card ok";
+    box.innerHTML = '<p class="verdict">✓ Genuine RadDesk report <span class="fa" style="display:inline">· گزارش معتبر</span></p><table>'
+      + row("Report", d.r + (d.n > 1 ? " (with addendum, version " + d.n + ")" : ""))
+      + row("Patient / بیمار", d.p) + row("Patient ID", d.i) + row("Study", d.s) + row("Study date", d.d)
+      + row("Signed", signed) + row("Doctor / پزشک", d.a) + row("Reg. No.", d.g)
+      + row("Doctor's code / کد پزشک", result.code, "code") + row("Content fingerprint", d.h, "code")
+      + "</table>";
+  });
+</script>
+</body>
+</html>

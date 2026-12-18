@@ -251,8 +251,12 @@ for each clinic, by study type, and works out the amount with your own prices.
 2. Select a clinic and press **Prices…**: your price for each study type (CT, MR, CR…), and one for
    **Any other type**. Each clinic can have its own prices.
 3. When a clinic pays, press **Payment received…** and type the amount. The list shows what is **still to pay**.
-4. **Save statement PDF…** makes a one-page statement for that clinic: totals by study type, then every report
-   (date, report number, patient, study, price). Send it with your monthly bill.
+4. **Preview statement…** shows the statement for that clinic first: totals by study type, then every report
+   (date, report number, patient, study, price). Check it, then in the preview:
+   - **Send to clinic…**: the clinic's address, a subject and a short message are filled in; change them if you
+     like and press **Send**. RadDesk asks once more (clinic, address, file) before anything leaves. Without an
+     email connection, **Write the email** opens a new email in your own mailbox: drag the statement into it.
+   - **Save…**: keep a copy wherever you like, to print or send another way.
 
 A report counts in the month you **first signed** it (an addendum is a correction, not a new report). Reports
 without a clinic are listed as **No clinic**: give them their clinic in the worklist so nothing is missed.
@@ -268,7 +272,9 @@ Choose **Take studies from Downloads** in **Settings → Receiving studies** (or
 - Keep using your email as today. When you **download** a study (ZIP, RAR, 7-Zip, DICOM, pictures or a
   folder), it appears in the worklist by itself, with a notification.
 - RadDesk only looks at downloads made **after** you turned this on, and only at files that can be
-  studies. Your own documents, photos and installers are left alone.
+  studies. Your own documents, photos and installers are left alone, and so are programs and app packages that
+  come as ZIP files (a Store package, a portable program, a Word file), even when they hold sample images. A
+  study disc (CD/DVD export with a DICOMDIR) still arrives, also when it carries a viewer program.
 - A download with **DICOM** images is added at once.
 - A download with **only pictures** (JPEG/PNG) could be your own photo, so it is not added by itself. A bar
   above the worklist says so: press **Review**. If you know the clinic, choose it under **Clinic for the

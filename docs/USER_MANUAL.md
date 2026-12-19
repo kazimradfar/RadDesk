@@ -48,6 +48,21 @@ RadDesk adapts itself to the computer: the more processor cores and free memory,
 open. On a computer with **4 or 8 GB of memory**, close the programs you are not using (extra browser tabs,
 other large programs) for the fastest work: see chapter 7.
 
+### The easiest way on Windows: the Microsoft Store
+
+Open **https://apps.microsoft.com/detail/9NM1CNT2C89G** (or search **RadDesk** in the Microsoft Store app) and
+click **Get**. RadDesk installs without any warning, appears in the Start menu, and the Store keeps it up to date
+by itself. If your computer has no Microsoft Store, or you prefer the setup file, use the steps below.
+
+Good to know about the Store version:
+- It keeps its studies and reports in your user folder (`C:\Users\<your name>\RadDesk`), so uninstalling never
+  removes them.
+- It does not show the "Update available" button: the Store brings each new version itself.
+- The downloaded version and the Store version keep separate data. Use one of them on a computer, not both;
+  if you change from one to the other, enter your licence key again (Settings → Licence).
+
+### With the setup file (Windows) or on a Mac
+
 1. **Download** `RadDesk_Setup_v….exe` from the RadDesk download page,
    **https://github.com/kazimradfar/RadDesk/releases/latest** (always the newest version).
 2. **Double-click** the file you downloaded.
@@ -686,7 +701,7 @@ A signed report is never changed. Use **Add addendum…**; the corrected version
 
 **Windows says "Windows protected your PC" when I install.**
 Click **More info**, then **Run anyway** (chapter 0). This appears because RadDesk has no paid commercial
-signature, not because something is wrong.
+signature, not because something is wrong. RadDesk from the **Microsoft Store** installs without this warning.
 
 **My antivirus asks about RadDesk.**
 Some antivirus programs are careful with new programs. Allow RadDesk if it was downloaded from the official
@@ -700,7 +715,8 @@ When your computer is online, RadDesk looks once a day whether a new version is 
 **Update available** button appears at the top right: it opens the download page. Download and install the new
 version over the old one (on a Mac: drag it onto Applications and choose **Replace**). Your studies, reports,
 settings and licence stay. RadDesk never updates by itself, and it only asks the download page for its newest
-version number. To turn this off: **Settings → Licence**.
+version number. To turn this off: **Settings → Licence**. RadDesk from the **Microsoft Store** has no such button:
+the Store updates it by itself.
 
 **Where do I get help?**
 Press **Contact us** in the left column (chapter 17).

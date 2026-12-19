@@ -17,6 +17,9 @@ Everything stays on your own computer.
 **Assets**, click `RadDesk_Setup_v….exe` for Windows 10 and 11 (64-bit; no administrator password needed),
 or the `…_Mac_AppleSilicon.dmg` / `…_Mac_Intel.dmg` for a Mac (macOS 13 or newer).
 
+**Windows: also in the Microsoft Store** (no installer warnings, updated by the Store):
+**[Get RadDesk from Microsoft](https://apps.microsoft.com/detail/9NM1CNT2C89G)**.
+
 **Free for 30 days**, with every feature. Licence options and prices are shown in the program (Settings → Licence).
 
 ![The worklist](docs/images/worklist.png)
